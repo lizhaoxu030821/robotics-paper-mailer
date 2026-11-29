@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2611.29771v1",
+    "title": "Into My Arms: Structured reinforcement learning for autonomous transport of objects and humans",
+    "published": "2026-11-22T21:03:09+00:00",
+    "sent_at": "2026-11-29T02:01:29.254789+00:00",
+    "score": 82
+  },
+  {
     "url": "https://arxiv.org/abs/2611.26293v2",
     "title": "LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control",
     "published": "2026-11-19T15:48:40+00:00",
