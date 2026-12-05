@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.01678v2",
+    "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
+    "published": "2026-12-01T12:27:04+00:00",
+    "sent_at": "2026-12-05T02:02:01.116010+00:00",
+    "score": 105
+  },
+  {
     "url": "https://arxiv.org/abs/2612.00607v2",
     "title": "Perceptive whole-body loco-manipulation in the wild",
     "published": "2026-12-01T00:24:19+00:00",
