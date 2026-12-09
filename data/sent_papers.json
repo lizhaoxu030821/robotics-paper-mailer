@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.10702v1",
+    "title": "EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation",
+    "published": "2026-12-07T09:41:18+00:00",
+    "sent_at": "2026-12-09T02:04:14.842602+00:00",
+    "score": 109
+  },
+  {
     "url": "https://arxiv.org/abs/2612.06980v1",
     "title": "AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments",
     "published": "2026-12-04T07:09:20+00:00",
