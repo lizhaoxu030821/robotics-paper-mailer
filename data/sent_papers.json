@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.12609v1",
+    "title": "HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning",
+    "published": "2026-12-08T07:18:33+00:00",
+    "sent_at": "2026-12-10T16:27:53.510292+00:00",
+    "score": 103
+  },
+  {
     "url": "https://arxiv.org/abs/2612.12774v1",
     "title": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning",
     "published": "2026-12-08T09:07:26+00:00",
