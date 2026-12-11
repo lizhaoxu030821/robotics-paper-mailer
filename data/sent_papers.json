@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.11498v1",
+    "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+    "published": "2026-12-07T17:05:02+00:00",
+    "sent_at": "2026-12-11T17:55:28.672855+00:00",
+    "score": 100
+  },
+  {
     "url": "https://arxiv.org/abs/2612.12609v1",
     "title": "HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning",
     "published": "2026-12-08T07:18:33+00:00",
