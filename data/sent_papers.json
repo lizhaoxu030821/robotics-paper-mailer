@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.10940v1",
+    "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+    "published": "2026-12-07T12:22:43+00:00",
+    "sent_at": "2026-12-12T16:36:18.112272+00:00",
+    "score": 99
+  },
+  {
     "url": "https://arxiv.org/abs/2612.11498v1",
     "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
     "published": "2026-12-07T17:05:02+00:00",
