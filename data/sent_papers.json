@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.19425v1",
+    "title": "Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers",
+    "published": "2026-12-11T21:41:06+00:00",
+    "sent_at": "2026-12-15T21:17:10.384682+00:00",
+    "score": 95
+  },
+  {
     "url": "https://arxiv.org/abs/2612.13867v1",
     "title": "Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies",
     "published": "2026-12-08T19:05:12+00:00",
