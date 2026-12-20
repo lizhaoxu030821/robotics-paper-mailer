@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.11989v1",
+    "title": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
+    "published": "2026-12-07T19:43:31+00:00",
+    "sent_at": "2026-12-20T02:01:49.385354+00:00",
+    "score": 85
+  },
+  {
     "url": "https://arxiv.org/abs/2612.16265v1",
     "title": "Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video",
     "published": "2026-12-10T07:31:43+00:00",
