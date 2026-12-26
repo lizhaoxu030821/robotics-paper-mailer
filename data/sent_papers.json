@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.41247v1",
+    "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+    "published": "2026-12-24T16:51:32+00:00",
+    "sent_at": "2026-12-26T02:01:55.473768+00:00",
+    "score": 110
+  },
+  {
     "url": "https://arxiv.org/abs/2612.38079v1",
     "title": "Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion",
     "published": "2026-12-23T00:18:08+00:00",
