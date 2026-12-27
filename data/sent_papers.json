@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.41209v1",
+    "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+    "published": "2026-12-24T16:24:52+00:00",
+    "sent_at": "2026-12-27T02:01:47.278499+00:00",
+    "score": 99
+  },
+  {
     "url": "https://arxiv.org/abs/2612.41247v1",
     "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
     "published": "2026-12-24T16:51:32+00:00",
