@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.29497v1",
+    "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+    "published": "2026-12-17T19:00:00+00:00",
+    "sent_at": "2026-12-28T02:07:39.968437+00:00",
+    "score": 93
+  },
+  {
     "url": "https://arxiv.org/abs/2612.41209v1",
     "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
     "published": "2026-12-24T16:24:52+00:00",
