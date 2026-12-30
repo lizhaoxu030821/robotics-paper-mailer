@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.44088v1",
+    "title": "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence",
+    "published": "2026-12-28T01:29:01+00:00",
+    "sent_at": "2026-12-30T02:03:34.919969+00:00",
+    "score": 101
+  },
+  {
     "url": "https://arxiv.org/abs/2612.41686v1",
     "title": "Swinging Like Tarzan: Learning Coordinated Continuous Bar-Skipping Brachiation for Humanoids",
     "published": "2026-12-25T03:01:21+00:00",
