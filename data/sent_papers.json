@@ -1,5 +1,12 @@
 [
   {
+    "url": "https://arxiv.org/abs/2612.49157v1",
+    "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "published": "2026-12-30T18:59:49+00:00",
+    "sent_at": "2027-01-01T02:03:42.796428+00:00",
+    "score": 107
+  },
+  {
     "url": "https://arxiv.org/abs/2612.46728v1",
     "title": "Interpretable and Efficient Equivariant State Representations for Locomotion Policies",
     "published": "2026-12-29T14:48:36+00:00",
